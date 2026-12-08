@@ -4,10 +4,12 @@
   "features": {
     "ghcr.io/shreyashsaitwal/rush-cli/rush:1": {}
   },
-  "postCreateCommand": "rush deps sync",
+  "postCreateCommand": "echo Lumen environment ready",
   "customizations": {
     "vscode": {
-      "extensions": ["GitHub.copilot-chat"]
+      "extensions": [
+        "GitHub.copilot-chat"
+      ]
     }
   }
 }
